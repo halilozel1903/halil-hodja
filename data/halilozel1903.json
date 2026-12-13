@@ -1,22 +1,22 @@
 {
   "activity": {
-    "currentStreakDays": 45,
-    "longestStreakDays": 45,
-    "activeCommitDays": 112,
+    "currentStreakDays": 46,
+    "longestStreakDays": 46,
+    "activeCommitDays": 113,
     "dailyPublicCommits": {
       "2025-12-15": 1,
       "2025-12-31": 1,
       "2026-02-20": 5,
-      "2026-04-05": 16,
       "2026-04-04": 7,
+      "2026-04-05": 16,
       "2026-04-18": 2,
       "2026-05-28": 3,
       "2026-05-27": 33,
       "2026-05-26": 28,
+      "2026-05-30": 28,
       "2026-05-24": 21,
       "2026-05-29": 2,
       "2026-05-31": 30,
-      "2026-05-30": 28,
       "2026-06-01": 13,
       "2026-06-04": 2,
       "2026-06-03": 2,
@@ -34,106 +34,106 @@
       "2026-06-25": 2,
       "2026-07-05": 9,
       "2026-07-09": 2,
-      "2026-09-14": 86,
       "2026-09-12": 17,
+      "2026-09-19": 12,
       "2026-09-18": 13,
       "2026-09-17": 26,
+      "2026-09-14": 86,
       "2026-09-15": 1,
       "2026-09-20": 39,
+      "2026-09-26": 103,
       "2026-09-23": 12,
       "2026-09-21": 5,
-      "2026-09-19": 12,
       "2026-10-01": 18,
       "2026-09-30": 133,
       "2026-10-02": 14,
-      "2026-09-27": 36,
-      "2026-09-26": 103,
       "2026-09-28": 74,
+      "2026-10-03": 11,
+      "2026-09-27": 36,
       "2026-09-29": 10,
       "2026-10-09": 10,
       "2026-10-08": 11,
       "2026-10-05": 6,
       "2026-10-04": 89,
-      "2026-10-03": 11,
       "2026-10-07": 26,
       "2026-10-06": 53,
+      "2026-10-17": 19,
       "2026-10-14": 8,
       "2026-10-13": 71,
       "2026-10-12": 66,
       "2026-10-16": 2,
       "2026-10-11": 22,
       "2026-10-19": 43,
-      "2026-10-18": 2,
-      "2026-10-17": 19,
       "2026-10-20": 50,
       "2026-10-22": 1,
       "2026-10-21": 10,
+      "2026-10-24": 5,
+      "2026-10-18": 2,
       "2026-10-23": 1,
+      "2026-10-31": 3,
       "2026-10-30": 3,
       "2026-10-29": 16,
       "2026-10-28": 11,
       "2026-10-26": 4,
-      "2026-10-24": 5,
+      "2026-11-07": 3,
       "2026-11-06": 2,
       "2026-11-05": 3,
       "2026-11-04": 2,
       "2026-11-03": 3,
       "2026-11-02": 2,
       "2026-11-01": 3,
-      "2026-10-31": 3,
+      "2026-11-14": 30,
       "2026-11-13": 2,
       "2026-11-12": 2,
       "2026-11-11": 2,
       "2026-11-10": 2,
       "2026-11-09": 2,
       "2026-11-08": 3,
-      "2026-11-07": 3,
-      "2026-11-15": 7,
-      "2026-11-14": 30,
+      "2026-11-21": 2,
       "2026-11-20": 2,
       "2026-11-19": 5,
       "2026-11-18": 2,
       "2026-11-17": 2,
       "2026-11-16": 2,
+      "2026-11-15": 7,
+      "2026-11-28": 2,
       "2026-11-27": 3,
       "2026-11-26": 2,
       "2026-11-25": 3,
       "2026-11-24": 2,
       "2026-11-23": 6,
       "2026-11-22": 3,
-      "2026-11-21": 2,
+      "2026-12-05": 5,
       "2026-12-04": 2,
       "2026-12-03": 1,
       "2026-12-02": 1,
       "2026-12-01": 1,
       "2026-11-30": 1,
       "2026-11-29": 2,
-      "2026-11-28": 2,
+      "2026-12-12": 29,
       "2026-12-11": 1,
       "2026-12-10": 2,
       "2026-12-09": 1,
       "2026-12-08": 2,
       "2026-12-07": 1,
-      "2026-12-06": 3,
-      "2026-12-05": 5
+      "2026-12-06": 3
     },
-    "publicCommits": 1498,
-    "pullRequests": 285,
-    "mergedPullRequests": 263,
+    "publicCommits": 1527,
+    "pullRequests": 290,
+    "mergedPullRequests": 268,
     "reviewedPullRequests": 1,
     "commitCoverageComplete": true,
     "period": {
-      "from": "2025-12-13T00:00:00.000Z",
-      "to": "2026-12-12T09:37:09.827Z",
+      "from": "2025-12-14T00:00:00.000Z",
+      "to": "2026-12-13T04:29:05.539Z",
       "days": 365
     },
     "definition": "public-default-branch-commit-contributions; public-authored-PRs-all-time; distinct-public-PRs-reviewed-all-time",
-    "currentContributionStreakDays": 78,
-    "longestContributionStreakDays": 78,
-    "activeContributionDays": 184,
-    "totalProfileContributions": 3227,
+    "currentContributionStreakDays": 79,
+    "longestContributionStreakDays": 79,
+    "activeContributionDays": 185,
+    "totalProfileContributions": 3294,
     "dailyProfileContributions": {
-      "2025-12-13": 0,
       "2025-12-14": 0,
       "2025-12-15": 1,
       "2025-12-16": 0,
@@ -497,11 +497,12 @@
       "2026-12-09": 9,
       "2026-12-10": 2,
       "2026-12-11": 4,
-      "2026-12-12": 15
+      "2026-12-12": 89,
+      "2026-12-13": 1
     },
     "contributionPeriod": {
-      "from": "2025-12-13",
-      "to": "2026-12-12",
+      "from": "2025-12-14",
+      "to": "2026-12-13",
       "days": 365
     },
     "calendarSource": "anonymous-public-github-profile",
@@ -509,7 +510,7 @@
   },
   "schemaVersion": 3,
   "username": "halilozel1903",
-  "generatedAt": "2026-12-12T09:37:15.425Z",
+  "generatedAt": "2026-12-13T04:29:11.827Z",
   "truncated": false,
   "legacyRepositoryNames": [
     "SwingExamples",
@@ -619,11 +620,133 @@
     "name": "Halil Özel",
     "avatar": "https://avatars.githubusercontent.com/u/22895813?v=4",
     "bio": "Android Developer 👨🏻‍💻",
-    "followers": 773,
+    "followers": 774,
     "publicRepos": 248,
     "url": "https://github.com/halilozel1903"
   },
   "repos": [
+    {
+      "name": "privacy-policies",
+      "created_at": "2026-11-19T17:28:22Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-12T18:07:24Z",
+      "language": "HTML",
+      "languages": {
+        "HTML": 15070
+      }
+    },
+    {
+      "name": "ReviewNudge",
+      "created_at": "2026-09-26T13:53:20Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-12T15:46:38Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 32260,
+        "Shell": 1768
+      }
+    },
+    {
+      "name": "KotlinTutorials",
+      "created_at": "2018-06-20T07:50:09Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 116,
+      "forks_count": 21,
+      "pushed_at": "2026-12-12T15:28:36Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 45419
+      }
+    },
+    {
+      "name": "ExoPlayerDemo",
+      "created_at": "2020-03-14T16:19:09Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 72,
+      "forks_count": 12,
+      "pushed_at": "2026-12-12T15:28:34Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 22358
+      }
+    },
+    {
+      "name": "Swift101",
+      "created_at": "2018-06-11T10:30:53Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 99,
+      "forks_count": 6,
+      "pushed_at": "2026-12-12T15:28:32Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 41783,
+        "Shell": 541
+      }
+    },
+    {
+      "name": "iOSProjects",
+      "created_at": "2018-06-28T13:41:41Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 150,
+      "forks_count": 32,
+      "pushed_at": "2026-12-12T15:28:31Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 298759,
+        "Ruby": 909
+      }
+    },
+    {
+      "name": "AndroidBluetoothChatApp",
+      "created_at": "2019-04-27T20:27:01Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 48,
+      "forks_count": 22,
+      "pushed_at": "2026-12-12T15:28:29Z",
+      "language": "Java",
+      "languages": {
+        "Java": 17037
+      }
+    },
     {
       "name": "halil-hodja",
       "created_at": "2026-10-28T17:20:32Z",
@@ -635,7 +758,7 @@
       "archived": false,
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-11T15:09:11Z",
+      "pushed_at": "2026-12-12T09:37:16Z",
       "language": "JavaScript",
       "languages": {
         "TypeScript": 61505,
@@ -753,23 +876,6 @@
       "pushed_at": "2026-11-22T15:04:00Z",
       "language": null,
       "languages": {}
-    },
-    {
-      "name": "privacy-policies",
-      "created_at": "2026-11-19T17:28:22Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-19T17:36:58Z",
-      "language": "HTML",
-      "languages": {
-        "HTML": 6436
-      }
     },
     {
       "name": "AndroidTVMovieParadise",
@@ -2225,24 +2331,6 @@
       }
     },
     {
-      "name": "ReviewNudge",
-      "created_at": "2026-09-26T13:53:20Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-10-06T16:39:16Z",
-      "language": "Kotlin",
-      "languages": {
-        "Kotlin": 32260,
-        "Shell": 1768
-      }
-    },
-    {
       "name": "compose-toast",
       "created_at": "2026-09-29T15:34:04Z",
       "private": false,
@@ -2488,23 +2576,6 @@
       "languages": {
         "Swift": 109450,
         "Shell": 8921
-      }
-    },
-    {
-      "name": "ExoPlayerDemo",
-      "created_at": "2020-03-14T16:19:09Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 72,
-      "forks_count": 12,
-      "pushed_at": "2026-10-01T08:43:36Z",
-      "language": "Kotlin",
-      "languages": {
-        "Kotlin": 22358
       }
     },
     {
@@ -2935,41 +3006,6 @@
       }
     },
     {
-      "name": "KotlinTutorials",
-      "created_at": "2018-06-20T07:50:09Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 116,
-      "forks_count": 21,
-      "pushed_at": "2026-09-12T15:09:18Z",
-      "language": "Kotlin",
-      "languages": {
-        "Kotlin": 45419
-      }
-    },
-    {
-      "name": "iOSProjects",
-      "created_at": "2018-06-28T13:41:41Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 150,
-      "forks_count": 32,
-      "pushed_at": "2026-07-09T08:23:47Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 298759,
-        "Ruby": 909
-      }
-    },
-    {
       "name": "KotlinPalindromeNumber",
       "created_at": "2023-03-26T17:18:38Z",
       "private": false,
@@ -3069,23 +3105,6 @@
       "language": "Kotlin",
       "languages": {
         "Kotlin": 5569
-      }
-    },
-    {
-      "name": "Swift101",
-      "created_at": "2018-06-11T10:30:53Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 99,
-      "forks_count": 6,
-      "pushed_at": "2026-06-04T12:15:46Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 41783
       }
     },
     {
@@ -3779,23 +3798,6 @@
       "language": "Swift",
       "languages": {
         "Swift": 2926
-      }
-    },
-    {
-      "name": "AndroidBluetoothChatApp",
-      "created_at": "2019-04-27T20:27:01Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 48,
-      "forks_count": 22,
-      "pushed_at": "2023-11-26T11:12:48Z",
-      "language": "Java",
-      "languages": {
-        "Java": 15703
       }
     },
     {
