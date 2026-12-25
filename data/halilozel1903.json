@@ -5,20 +5,20 @@
     "activeCommitDays": null,
     "dailyPublicCommits": null,
     "publicCommits": null,
-    "pullRequests": 529,
-    "mergedPullRequests": 505,
+    "pullRequests": 533,
+    "mergedPullRequests": 509,
     "reviewedPullRequests": 1,
     "commitCoverageComplete": false,
     "period": {
       "from": "2025-12-26T00:00:00.000Z",
-      "to": "2026-12-25T13:49:32.680Z",
+      "to": "2026-12-25T22:57:29.730Z",
       "days": 365
     },
     "definition": "public-default-branch-commit-contributions; public-authored-PRs-all-time; distinct-public-PRs-reviewed-all-time",
     "currentContributionStreakDays": 91,
     "longestContributionStreakDays": 91,
     "activeContributionDays": 196,
-    "totalProfileContributions": 4107,
+    "totalProfileContributions": 4323,
     "dailyProfileContributions": {
       "2025-12-26": 0,
       "2025-12-27": 0,
@@ -294,10 +294,10 @@
       "2026-09-23": 12,
       "2026-09-24": 0,
       "2026-09-25": 0,
-      "2026-09-26": 123,
-      "2026-09-27": 47,
-      "2026-09-28": 97,
-      "2026-09-29": 38,
+      "2026-09-26": 120,
+      "2026-09-27": 39,
+      "2026-09-28": 93,
+      "2026-09-29": 34,
       "2026-09-30": 137,
       "2026-10-01": 18,
       "2026-10-02": 14,
@@ -383,8 +383,8 @@
       "2026-12-21": 25,
       "2026-12-22": 3,
       "2026-12-23": 3,
-      "2026-12-24": 83,
-      "2026-12-25": 611
+      "2026-12-24": 114,
+      "2026-12-25": 815
     },
     "contributionPeriod": {
       "from": "2025-12-26",
@@ -396,7 +396,7 @@
   },
   "schemaVersion": 3,
   "username": "halilozel1903",
-  "generatedAt": "2026-12-25T13:49:39.744Z",
+  "generatedAt": "2026-12-25T22:57:36.030Z",
   "truncated": false,
   "legacyRepositoryNames": [
     "SwingExamples",
@@ -506,11 +506,426 @@
     "name": "Halil Özel",
     "avatar": "https://avatars.githubusercontent.com/u/22895813?v=4",
     "bio": "Android Developer 👨🏻‍💻",
-    "followers": 773,
-    "publicRepos": 248,
+    "followers": 772,
+    "publicRepos": 267,
     "url": "https://github.com/halilozel1903"
   },
   "repos": [
+    {
+      "name": "DropShelf",
+      "created_at": "2026-12-25T22:31:09Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:57:16Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 61317,
+        "Shell": 2585
+      }
+    },
+    {
+      "name": "compose-shortcuts",
+      "created_at": "2026-12-25T22:30:53Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:56:19Z",
+      "language": "Kotlin",
+      "languages": {
+        "Shell": 9877,
+        "Kotlin": 44783
+      }
+    },
+    {
+      "name": "glance-widget-kit",
+      "created_at": "2026-12-25T22:31:14Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:55:44Z",
+      "language": "Kotlin",
+      "languages": {
+        "Shell": 11209,
+        "Kotlin": 56453
+      }
+    },
+    {
+      "name": "AmbientKit",
+      "created_at": "2026-12-25T22:30:48Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:55:43Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 102063,
+        "Shell": 11758
+      }
+    },
+    {
+      "name": "compose-shader-effects",
+      "created_at": "2026-12-25T22:31:20Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:52:52Z",
+      "language": "Kotlin",
+      "languages": {
+        "Shell": 9665,
+        "Kotlin": 49453
+      }
+    },
+    {
+      "name": "lichess-kotlin",
+      "created_at": "2026-12-25T22:30:59Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:50:42Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 99187,
+        "Shell": 8764
+      }
+    },
+    {
+      "name": "ShaderTransitions",
+      "created_at": "2026-12-25T22:30:43Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:49:09Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 25323,
+        "Python": 12440,
+        "Metal": 8825,
+        "Shell": 10743
+      }
+    },
+    {
+      "name": "iNaturalistKit",
+      "created_at": "2026-12-25T22:31:04Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T22:39:18Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 107951,
+        "Shell": 10728
+      }
+    },
+    {
+      "name": "AndroidTVMovieParadise",
+      "created_at": "2019-12-01T16:45:40Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 231,
+      "forks_count": 73,
+      "pushed_at": "2026-12-25T20:34:00Z",
+      "language": "Java",
+      "languages": {
+        "Java": 262758,
+        "Shell": 1329
+      }
+    },
+    {
+      "name": "uc-aylar-privacy",
+      "created_at": "2026-12-05T21:59:27Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T18:28:18Z",
+      "language": null,
+      "languages": {}
+    },
+    {
+      "name": "ParallaxHeader",
+      "created_at": "2026-12-25T15:20:36Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T17:12:54Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 83472,
+        "Python": 14005,
+        "Shell": 10728
+      }
+    },
+    {
+      "name": "FaceToFace",
+      "created_at": "2026-12-25T15:21:10Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T17:11:46Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 30507,
+        "Shell": 8343
+      }
+    },
+    {
+      "name": "ISSKit",
+      "created_at": "2026-12-25T15:20:25Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T16:27:11Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 181828,
+        "Shell": 17905
+      }
+    },
+    {
+      "name": "compose-page-flip",
+      "created_at": "2026-12-25T15:20:52Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T16:27:09Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 32857,
+        "Shell": 9716
+      }
+    },
+    {
+      "name": "compose-flex-mode",
+      "created_at": "2026-12-25T15:20:46Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T16:17:12Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 28079,
+        "Shell": 10739
+      }
+    },
+    {
+      "name": "android-auto-media",
+      "created_at": "2026-12-25T15:20:41Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T16:06:38Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 121801,
+        "Shell": 9831
+      }
+    },
+    {
+      "name": "deckofcards-kotlin",
+      "created_at": "2026-12-25T15:20:30Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T16:06:38Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 57675,
+        "Shell": 9284
+      }
+    },
+    {
+      "name": "StoryPlayer",
+      "created_at": "2026-12-25T15:20:15Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T16:06:22Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 95944,
+        "Shell": 9658,
+        "Python": 20589
+      }
+    },
+    {
+      "name": "car-media-templates",
+      "created_at": "2026-12-25T15:20:58Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T16:06:20Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 28773,
+        "Shell": 8418
+      }
+    },
+    {
+      "name": "wear-widgets-kit",
+      "created_at": "2026-12-25T15:21:04Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T15:57:42Z",
+      "language": "Kotlin",
+      "languages": {
+        "Shell": 8186,
+        "Kotlin": 26087
+      }
+    },
+    {
+      "name": "compose-pager-indicator",
+      "created_at": "2026-12-25T15:20:19Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T15:44:27Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 79617,
+        "Shell": 9323
+      }
+    },
+    {
+      "name": "HealthCards",
+      "created_at": "2026-10-13T17:25:50Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T14:45:59Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 154379,
+        "Shell": 11261
+      }
+    },
+    {
+      "name": "SkeletonKit",
+      "created_at": "2026-09-27T08:13:44Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T14:45:55Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 74231,
+        "Shell": 2961
+      }
+    },
     {
       "name": "CodeField",
       "created_at": "2026-09-27T07:31:07Z",
@@ -522,11 +937,102 @@
       "archived": false,
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-25T13:47:48Z",
+      "pushed_at": "2026-12-25T14:19:32Z",
       "language": "Swift",
       "languages": {
         "Swift": 37478,
-        "Shell": 2674
+        "Shell": 2961
+      }
+    },
+    {
+      "name": "TVShelfKit",
+      "created_at": "2026-09-29T15:33:49Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T14:19:23Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 106624,
+        "Shell": 3857
+      }
+    },
+    {
+      "name": "CarouselKit",
+      "created_at": "2026-10-19T18:04:28Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T14:19:17Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 78443,
+        "Shell": 9714
+      }
+    },
+    {
+      "name": "SwiftVideoTutorial",
+      "created_at": "2019-06-14T11:09:43Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 9,
+      "forks_count": 1,
+      "pushed_at": "2026-12-25T14:09:02Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 5478
+      }
+    },
+    {
+      "name": "AdaptiveStack",
+      "created_at": "2026-09-29T15:36:35Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T13:54:30Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 94958,
+        "Shell": 12304
+      }
+    },
+    {
+      "name": "halil-hodja",
+      "created_at": "2026-10-28T17:20:32Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T13:49:41Z",
+      "language": "JavaScript",
+      "languages": {
+        "TypeScript": 61505,
+        "CSS": 31638,
+        "JavaScript": 123630,
+        "Shell": 18059
       }
     },
     {
@@ -581,24 +1087,6 @@
       "languages": {
         "Swift": 30039,
         "Shell": 2411
-      }
-    },
-    {
-      "name": "TVShelfKit",
-      "created_at": "2026-09-29T15:33:49Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-25T13:47:25Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 105548,
-        "Shell": 3857
       }
     },
     {
@@ -692,24 +1180,6 @@
       }
     },
     {
-      "name": "AdaptiveStack",
-      "created_at": "2026-09-29T15:36:35Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-25T13:06:34Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 94455,
-        "Shell": 12304
-      }
-    },
-    {
       "name": "ITunesSearchKit",
       "created_at": "2026-10-13T17:25:10Z",
       "private": false,
@@ -725,24 +1195,6 @@
       "languages": {
         "Swift": 207114,
         "Shell": 13675
-      }
-    },
-    {
-      "name": "HealthCards",
-      "created_at": "2026-10-13T17:25:50Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-25T12:59:49Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 154033,
-        "Shell": 11261
       }
     },
     {
@@ -873,24 +1325,6 @@
       }
     },
     {
-      "name": "SkeletonKit",
-      "created_at": "2026-09-27T08:13:44Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-25T12:40:28Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 74231,
-        "Shell": 2961
-      }
-    },
-    {
       "name": "UpdatePrompt",
       "created_at": "2026-09-27T07:31:39Z",
       "private": false,
@@ -962,24 +1396,6 @@
       }
     },
     {
-      "name": "CarouselKit",
-      "created_at": "2026-10-19T18:04:28Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-25T12:07:54Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 78443,
-        "Shell": 9714
-      }
-    },
-    {
       "name": "SimpleWeatherApp",
       "created_at": "2018-09-12T16:08:25Z",
       "private": false,
@@ -1029,23 +1445,6 @@
       "languages": {
         "Swift": 152579,
         "Shell": 5976
-      }
-    },
-    {
-      "name": "SwiftVideoTutorial",
-      "created_at": "2019-06-14T11:09:43Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 9,
-      "forks_count": 1,
-      "pushed_at": "2026-12-25T11:38:41Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 5478
       }
     },
     {
@@ -1727,26 +2126,6 @@
       "language": "Kotlin",
       "languages": {
         "Kotlin": 8972
-      }
-    },
-    {
-      "name": "halil-hodja",
-      "created_at": "2026-10-28T17:20:32Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-25T06:02:17Z",
-      "language": "JavaScript",
-      "languages": {
-        "TypeScript": 61505,
-        "CSS": 31638,
-        "JavaScript": 123630,
-        "Shell": 18059
       }
     },
     {
@@ -3434,21 +3813,6 @@
       }
     },
     {
-      "name": "uc-aylar-privacy",
-      "created_at": "2026-12-05T21:59:27Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-24T18:25:39Z",
-      "language": null,
-      "languages": {}
-    },
-    {
       "name": "privacy-policies",
       "created_at": "2026-11-19T17:28:22Z",
       "private": false,
@@ -3646,24 +4010,6 @@
       "pushed_at": "2026-11-22T15:04:00Z",
       "language": null,
       "languages": {}
-    },
-    {
-      "name": "AndroidTVMovieParadise",
-      "created_at": "2019-12-01T16:45:40Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 231,
-      "forks_count": 73,
-      "pushed_at": "2026-11-15T15:31:21Z",
-      "language": "Java",
-      "languages": {
-        "Java": 225523,
-        "Shell": 2038
-      }
     },
     {
       "name": "DovizApp",
