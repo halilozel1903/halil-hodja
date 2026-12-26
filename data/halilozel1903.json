@@ -122,7 +122,7 @@
       "2026-12-14": 1,
       "2026-12-13": 4,
       "2026-12-12": 29,
-      "2026-12-26": 10,
+      "2026-12-26": 32,
       "2026-12-19": 4,
       "2026-12-20": 3,
       "2026-12-21": 2,
@@ -131,21 +131,21 @@
       "2026-12-24": 12,
       "2026-12-25": 492
     },
-    "publicCommits": 2069,
-    "pullRequests": 547,
-    "mergedPullRequests": 519,
+    "publicCommits": 2091,
+    "pullRequests": 565,
+    "mergedPullRequests": 540,
     "reviewedPullRequests": 1,
     "commitCoverageComplete": true,
     "period": {
       "from": "2025-12-27T00:00:00.000Z",
-      "to": "2026-12-26T01:44:34.161Z",
+      "to": "2026-12-26T05:55:08.345Z",
       "days": 365
     },
     "definition": "public-default-branch-commit-contributions; public-authored-PRs-all-time; distinct-public-PRs-reviewed-all-time",
     "currentContributionStreakDays": 92,
     "longestContributionStreakDays": 92,
     "activeContributionDays": 197,
-    "totalProfileContributions": 4371,
+    "totalProfileContributions": 4412,
     "dailyProfileContributions": {
       "2025-12-27": 0,
       "2025-12-28": 0,
@@ -511,7 +511,7 @@
       "2026-12-23": 3,
       "2026-12-24": 114,
       "2026-12-25": 853,
-      "2026-12-26": 11
+      "2026-12-26": 52
     },
     "contributionPeriod": {
       "from": "2025-12-27",
@@ -523,7 +523,7 @@
   },
   "schemaVersion": 3,
   "username": "halilozel1903",
-  "generatedAt": "2026-12-26T01:44:43.477Z",
+  "generatedAt": "2026-12-26T05:55:17.125Z",
   "truncated": false,
   "legacyRepositoryNames": [
     "SwingExamples",
@@ -639,6 +639,390 @@
   },
   "repos": [
     {
+      "name": "iOSProjects",
+      "created_at": "2018-06-28T13:41:41Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 150,
+      "forks_count": 32,
+      "pushed_at": "2026-12-26T05:40:21Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 298759,
+        "Ruby": 909
+      }
+    },
+    {
+      "name": "Swift-GestureRecognizer",
+      "created_at": "2017-10-06T07:37:57Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T05:23:21Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 41031
+      }
+    },
+    {
+      "name": "iOSComponentsProgrammatically",
+      "created_at": "2018-10-27T15:54:34Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T03:59:56Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 54755
+      }
+    },
+    {
+      "name": "ezan-vakti-macos",
+      "created_at": "2026-09-26T19:05:37Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T03:47:24Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 59690
+      }
+    },
+    {
+      "name": "FlatListApp",
+      "created_at": "2021-01-06T08:47:40Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T03:44:57Z",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 14337
+      }
+    },
+    {
+      "name": "CoderSwagApp",
+      "created_at": "2018-09-19T16:05:23Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 1,
+      "pushed_at": "2026-12-26T03:21:10Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 18410
+      }
+    },
+    {
+      "name": "LumaShade",
+      "created_at": "2026-09-26T18:16:27Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T03:21:06Z",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 28472,
+        "HTML": 6151,
+        "Swift": 3580,
+        "CSS": 387
+      }
+    },
+    {
+      "name": "AppleTVPopularMovies",
+      "created_at": "2019-08-30T17:01:05Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 5,
+      "forks_count": 4,
+      "pushed_at": "2026-12-26T03:21:02Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 93074
+      }
+    },
+    {
+      "name": "Swift-Calculate-Example",
+      "created_at": "2017-10-05T14:16:42Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T03:13:13Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 53542
+      }
+    },
+    {
+      "name": "iOSObjectOrientedProgramming",
+      "created_at": "2018-10-22T15:23:40Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T03:04:45Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 56735
+      }
+    },
+    {
+      "name": "swift-lessons",
+      "created_at": "2026-09-17T16:56:16Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T03:04:41Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 10079,
+        "Shell": 677,
+        "Python": 3287
+      }
+    },
+    {
+      "name": "marquee",
+      "created_at": "2026-09-26T21:50:10Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T02:50:09Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 50972
+      }
+    },
+    {
+      "name": "TicTacToeGame",
+      "created_at": "2018-08-18T18:35:44Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 5,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T02:49:46Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 12671
+      }
+    },
+    {
+      "name": "AndroidTVApp",
+      "created_at": "2019-06-26T06:34:28Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 28,
+      "forks_count": 7,
+      "pushed_at": "2026-12-26T02:49:42Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 27790
+      }
+    },
+    {
+      "name": "StonePaperScissorsGame",
+      "created_at": "2018-07-20T13:58:58Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 16,
+      "forks_count": 2,
+      "pushed_at": "2026-12-26T02:43:52Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 12517
+      }
+    },
+    {
+      "name": "Swift101",
+      "created_at": "2018-06-11T10:30:53Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 99,
+      "forks_count": 6,
+      "pushed_at": "2026-12-26T02:30:41Z",
+      "language": "Swift",
+      "languages": {
+        "Swift": 36541,
+        "Shell": 886
+      }
+    },
+    {
+      "name": "AndroidBluetoothChatApp",
+      "created_at": "2019-04-27T20:27:01Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 48,
+      "forks_count": 22,
+      "pushed_at": "2026-12-26T02:29:12Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 32353
+      }
+    },
+    {
+      "name": "tempo-video-speed-controller",
+      "created_at": "2026-11-23T09:39:50Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T02:27:10Z",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 28316,
+        "CSS": 5336,
+        "HTML": 3164,
+        "Python": 7172
+      }
+    },
+    {
+      "name": "ExoPlayerDemo",
+      "created_at": "2020-03-14T16:19:09Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 72,
+      "forks_count": 12,
+      "pushed_at": "2026-12-26T02:03:24Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 28120
+      }
+    },
+    {
+      "name": "ExoPlayerDrm",
+      "created_at": "2020-09-19T14:17:14Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 49,
+      "forks_count": 13,
+      "pushed_at": "2026-12-26T01:55:07Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 36669
+      }
+    },
+    {
+      "name": "HuaweiMapKitApp",
+      "created_at": "2020-10-24T18:24:18Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 4,
+      "forks_count": 1,
+      "pushed_at": "2026-12-26T01:55:03Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 27078
+      }
+    },
+    {
+      "name": "VideoPlayerComposeSample",
+      "created_at": "2024-01-27T13:50:51Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 1,
+      "pushed_at": "2026-12-26T01:54:58Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 24807
+      }
+    },
+    {
       "name": "halil-hodja",
       "created_at": "2026-10-28T17:20:32Z",
       "private": false,
@@ -649,12 +1033,12 @@
       "archived": false,
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-26T01:44:09Z",
+      "pushed_at": "2026-12-26T01:44:44Z",
       "language": "JavaScript",
       "languages": {
-        "TypeScript": 61505,
-        "CSS": 31638,
-        "JavaScript": 123630,
+        "TypeScript": 62532,
+        "CSS": 31839,
+        "JavaScript": 128396,
         "Shell": 18059
       }
     },
@@ -673,57 +1057,6 @@
       "language": "Kotlin",
       "languages": {
         "Kotlin": 37105
-      }
-    },
-    {
-      "name": "VideoPlayerComposeSample",
-      "created_at": "2024-01-27T13:50:51Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 1,
-      "pushed_at": "2026-12-25T23:35:48Z",
-      "language": "Kotlin",
-      "languages": {
-        "Kotlin": 16878
-      }
-    },
-    {
-      "name": "ExoPlayerDemo",
-      "created_at": "2020-03-14T16:19:09Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 72,
-      "forks_count": 12,
-      "pushed_at": "2026-12-25T23:34:30Z",
-      "language": "Kotlin",
-      "languages": {
-        "Kotlin": 22358
-      }
-    },
-    {
-      "name": "ExoPlayerDrm",
-      "created_at": "2020-09-19T14:17:14Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 49,
-      "forks_count": 13,
-      "pushed_at": "2026-12-25T23:33:09Z",
-      "language": "Kotlin",
-      "languages": {
-        "Kotlin": 35083
       }
     },
     {
@@ -779,23 +1112,6 @@
       "languages": {
         "Swift": 103358,
         "Shell": 11956
-      }
-    },
-    {
-      "name": "HuaweiMapKitApp",
-      "created_at": "2020-10-24T18:24:18Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 4,
-      "forks_count": 1,
-      "pushed_at": "2026-12-25T23:29:08Z",
-      "language": "Kotlin",
-      "languages": {
-        "Kotlin": 26429
       }
     },
     {
@@ -4178,59 +4494,6 @@
       }
     },
     {
-      "name": "Swift101",
-      "created_at": "2018-06-11T10:30:53Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 99,
-      "forks_count": 6,
-      "pushed_at": "2026-12-12T15:28:32Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 41783,
-        "Shell": 541
-      }
-    },
-    {
-      "name": "iOSProjects",
-      "created_at": "2018-06-28T13:41:41Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 150,
-      "forks_count": 32,
-      "pushed_at": "2026-12-12T15:28:31Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 298759,
-        "Ruby": 909
-      }
-    },
-    {
-      "name": "AndroidBluetoothChatApp",
-      "created_at": "2019-04-27T20:27:01Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 48,
-      "forks_count": 22,
-      "pushed_at": "2026-12-12T15:28:29Z",
-      "language": "Java",
-      "languages": {
-        "Java": 17037
-      }
-    },
-    {
       "name": "bayram-mesajlari-privacy",
       "created_at": "2026-12-06T16:15:31Z",
       "private": false,
@@ -4291,26 +4554,6 @@
       "languages": {}
     },
     {
-      "name": "tempo-video-speed-controller",
-      "created_at": "2026-11-23T09:39:50Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 2,
-      "forks_count": 0,
-      "pushed_at": "2026-11-23T09:53:51Z",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 25373,
-        "CSS": 5296,
-        "HTML": 2717,
-        "Python": 7071
-      }
-    },
-    {
       "name": "linux-ogreniyorum-privacy",
       "created_at": "2026-11-22T15:00:03Z",
       "private": false,
@@ -4339,254 +4582,6 @@
       "pushed_at": "2026-10-29T19:54:45Z",
       "language": null,
       "languages": {}
-    },
-    {
-      "name": "FlatListApp",
-      "created_at": "2021-01-06T08:47:40Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-10-29T07:34:14Z",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 13016,
-        "Starlark": 1922,
-        "Java": 6230,
-        "Ruby": 791,
-        "Objective-C": 4436
-      }
-    },
-    {
-      "name": "TicTacToeGame",
-      "created_at": "2018-08-18T18:35:44Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 5,
-      "forks_count": 0,
-      "pushed_at": "2026-10-23T05:31:11Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 10976
-      }
-    },
-    {
-      "name": "StonePaperScissorsGame",
-      "created_at": "2018-07-20T13:58:58Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 16,
-      "forks_count": 2,
-      "pushed_at": "2026-10-22T06:32:47Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 8698
-      }
-    },
-    {
-      "name": "iOSComponentsProgrammatically",
-      "created_at": "2018-10-27T15:54:34Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-10-16T13:40:24Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 43211
-      }
-    },
-    {
-      "name": "iOSObjectOrientedProgramming",
-      "created_at": "2018-10-22T15:23:40Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-10-13T05:44:16Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 56736
-      }
-    },
-    {
-      "name": "Swift-Calculate-Example",
-      "created_at": "2017-10-05T14:16:42Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 2,
-      "forks_count": 0,
-      "pushed_at": "2026-10-12T05:51:59Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 49005
-      }
-    },
-    {
-      "name": "Swift-GestureRecognizer",
-      "created_at": "2017-10-06T07:37:57Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-10-11T19:20:33Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 41031
-      }
-    },
-    {
-      "name": "CoderSwagApp",
-      "created_at": "2018-09-19T16:05:23Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 1,
-      "pushed_at": "2026-10-05T05:53:45Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 3173
-      }
-    },
-    {
-      "name": "ezan-vakti-macos",
-      "created_at": "2026-09-26T19:05:37Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-09-28T20:55:14Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 49168
-      }
-    },
-    {
-      "name": "AppleTVPopularMovies",
-      "created_at": "2019-08-30T17:01:05Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 5,
-      "forks_count": 4,
-      "pushed_at": "2026-09-27T13:40:54Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 87377
-      }
-    },
-    {
-      "name": "marquee",
-      "created_at": "2026-09-26T21:50:10Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-09-27T13:38:48Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 50972
-      }
-    },
-    {
-      "name": "LumaShade",
-      "created_at": "2026-09-26T18:16:27Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-09-26T19:00:56Z",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 15575,
-        "HTML": 10371,
-        "Swift": 3580,
-        "CSS": 387
-      }
-    },
-    {
-      "name": "AndroidTVApp",
-      "created_at": "2019-06-26T06:34:28Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 28,
-      "forks_count": 7,
-      "pushed_at": "2026-09-20T15:39:36Z",
-      "language": "Java",
-      "languages": {
-        "Java": 38337,
-        "Python": 3631
-      }
-    },
-    {
-      "name": "swift-lessons",
-      "created_at": "2026-09-17T16:56:16Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-09-17T17:01:53Z",
-      "language": "Swift",
-      "languages": {
-        "Swift": 10079,
-        "Shell": 677,
-        "Python": 3287
-      }
     },
     {
       "name": "ChristmasApp",
