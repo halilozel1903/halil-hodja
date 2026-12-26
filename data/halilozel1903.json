@@ -122,7 +122,7 @@
       "2026-12-14": 1,
       "2026-12-13": 4,
       "2026-12-12": 29,
-      "2026-12-26": 88,
+      "2026-12-26": 92,
       "2026-12-19": 4,
       "2026-12-20": 3,
       "2026-12-21": 2,
@@ -131,21 +131,21 @@
       "2026-12-24": 12,
       "2026-12-25": 492
     },
-    "publicCommits": 2147,
-    "pullRequests": 586,
-    "mergedPullRequests": 561,
+    "publicCommits": 2151,
+    "pullRequests": 587,
+    "mergedPullRequests": 562,
     "reviewedPullRequests": 1,
     "commitCoverageComplete": true,
     "period": {
       "from": "2025-12-27T00:00:00.000Z",
-      "to": "2026-12-26T13:06:26.066Z",
+      "to": "2026-12-26T21:51:38.666Z",
       "days": 365
     },
     "definition": "public-default-branch-commit-contributions; public-authored-PRs-all-time; distinct-public-PRs-reviewed-all-time",
     "currentContributionStreakDays": 92,
     "longestContributionStreakDays": 92,
     "activeContributionDays": 197,
-    "totalProfileContributions": 4528,
+    "totalProfileContributions": 4791,
     "dailyProfileContributions": {
       "2025-12-27": 0,
       "2025-12-28": 0,
@@ -511,7 +511,7 @@
       "2026-12-23": 3,
       "2026-12-24": 114,
       "2026-12-25": 853,
-      "2026-12-26": 169
+      "2026-12-26": 432
     },
     "contributionPeriod": {
       "from": "2025-12-27",
@@ -523,7 +523,7 @@
   },
   "schemaVersion": 3,
   "username": "halilozel1903",
-  "generatedAt": "2026-12-26T13:06:35.571Z",
+  "generatedAt": "2026-12-26T21:51:46.962Z",
   "truncated": false,
   "legacyRepositoryNames": [
     "SwingExamples",
@@ -638,6 +638,43 @@
     "url": "https://github.com/halilozel1903"
   },
   "repos": [
+    {
+      "name": "privacy-policies",
+      "created_at": "2026-11-19T17:28:22Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T13:12:07Z",
+      "language": "HTML",
+      "languages": {
+        "HTML": 52348
+      }
+    },
+    {
+      "name": "halil-hodja",
+      "created_at": "2026-10-28T17:20:32Z",
+      "private": false,
+      "owner": {
+        "login": "halilozel1903"
+      },
+      "fork": false,
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T13:06:36Z",
+      "language": "JavaScript",
+      "languages": {
+        "TypeScript": 62532,
+        "CSS": 31839,
+        "JavaScript": 128396,
+        "Shell": 18059
+      }
+    },
     {
       "name": "iOSObjectOrientedProgramming",
       "created_at": "2018-10-22T15:23:40Z",
@@ -1013,26 +1050,6 @@
       "languages": {
         "Swift": 271248,
         "HTML": 790
-      }
-    },
-    {
-      "name": "halil-hodja",
-      "created_at": "2026-10-28T17:20:32Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-26T05:55:17Z",
-      "language": "JavaScript",
-      "languages": {
-        "TypeScript": 62532,
-        "CSS": 31839,
-        "JavaScript": 128396,
-        "Shell": 18059
       }
     },
     {
@@ -4492,23 +4509,6 @@
       "language": "Kotlin",
       "languages": {
         "Kotlin": 67037
-      }
-    },
-    {
-      "name": "privacy-policies",
-      "created_at": "2026-11-19T17:28:22Z",
-      "private": false,
-      "owner": {
-        "login": "halilozel1903"
-      },
-      "fork": false,
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-13T11:53:15Z",
-      "language": "HTML",
-      "languages": {
-        "HTML": 35240
       }
     },
     {
