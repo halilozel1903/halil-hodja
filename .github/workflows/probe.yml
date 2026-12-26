@@ -1,0 +1,11 @@
+name: Probe
+on: {push: {branches: ['probe/**']}}
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/refresh-data.mjs && node -e 'const d=require("./data/halilozel1903.json"),a=d.activity;console.log("RESULT",JSON.stringify({...a,dailyPublicCommits:Object.entries(a.dailyPublicCommits||{}).slice(-10),dailyProfileContributions:0}))' && gzip -9c data/halilozel1903.json | base64 -w0 | fold -w 20000 | sed 's/^/BLOB /'
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
