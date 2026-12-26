@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Keep public commit counts and active commit days when commits reach more than 100 repositories in a week or a day.
+- Give C#, PHP, Vue, SCSS and Jupyter Notebook their own colors; C# was almost the same yellow as Java.
+- Separate the rows of eight-language bar charts.
+- Move the hero label and tags off the card's numbers.
+- Show load errors in Turkish in the Turkish studio, and ignore the result of a replaced scan.
+- Leave unavailable streaks out of the card's accessibility description.
+- Run ESLint in CI.
 - Add more space between activity values and captions, including the streak ring label.
 - Export HTML card pairs at equal heights with an explicit gap; add a rendering revision to new image URLs to avoid older GitHub image caches.
 

@@ -106,6 +106,59 @@ test("a repository cap yields unavailable commit metrics rather than invented pa
   assert.equal(a.commitCoverageComplete, false);
   assert.equal(a.pullRequests, 12);
 });
+function crowdedApi({ viewer, privateRepo = false }) {
+  const busyDay = "2026-10-28";
+  const entry = (from, isPrivate = false) => ({
+    repository: { isPrivate },
+    contributions: {
+      pageInfo: { hasNextPage: false },
+      nodes: [{ commitCount: 1, occurredAt: from }],
+    },
+  });
+  return async (path, body) => {
+    if (body.query.includes("PublicPullRequests")) return api()(path, body);
+    const user = {};
+    for (const [, alias, from, to] of body.query.matchAll(
+      /(\w+):contributionsCollection\(from:"([^"]+)",to:"([^"]+)"\)/g,
+    )) {
+      const busy = from.slice(0, 10) <= busyDay && to.slice(0, 10) >= busyDay;
+      const repos = busy ? 186 : alias.startsWith("d") ? 1 : 0;
+      user[alias] = {
+        totalCommitContributions: busy ? 492 : repos,
+        totalRepositoriesWithContributedCommits: repos,
+        commitContributionsByRepository: Array.from(
+          { length: Math.min(100, repos) },
+          (_, i) => entry(from, busy && privateRepo && i === 0),
+        ),
+      };
+    }
+    return { data: { data: { viewer: { login: viewer }, user } } };
+  };
+}
+test("a week above the repository cap is counted day by day", async () => {
+  const a = await collectActivity(
+    "test-user",
+    crowdedApi({ viewer: "github-actions[bot]" }),
+    now,
+  );
+  assert.equal(a.commitCoverageComplete, true);
+  assert.equal(a.dailyPublicCommits["2026-10-28"], 492);
+  assert.equal(a.dailyPublicCommits["2026-10-27"], 1);
+  assert.equal(
+    a.publicCommits,
+    Object.values(a.dailyPublicCommits).reduce((x, y) => x + y, 0),
+  );
+});
+test("a crowded day is never estimated for viewers that may see private commits", async () => {
+  for (const options of [
+    { viewer: "test-user" },
+    { viewer: "github-actions[bot]", privateRepo: true },
+  ]) {
+    const a = await collectActivity("test-user", crowdedApi(options), now);
+    assert.equal(a.publicCommits, null);
+    assert.equal(a.commitCoverageComplete, false);
+  }
+});
 const profile = {
   user: { login: "dev", name: "Developer" },
   stats: { repos: 12, stars: 40, forks: 3, followers: 99999 },
@@ -155,4 +208,19 @@ test("language colors are distinct and eight bar rows have separate labels and t
   for (let i = 1; i < ys.length; i++) assert.ok(ys[i] - ys[i - 1] >= 25);
   assert.ok(!svg.includes('<text x="24" y="281"'));
   assert.deepEqual(cardDimensions("languages"), { width: 500, height: 360 });
+});
+test("known languages keep distinct colors and descriptions never expose missing streaks", () => {
+  assert.notEqual(languageColors["C#"], languageColors.Java);
+  const svg = renderCard(
+    {
+      ...profile,
+      activity: {
+        ...profile.activity,
+        currentContributionStreakDays: null,
+        longestContributionStreakDays: null,
+      },
+    },
+    { type: "stats" },
+  );
+  assert.ok(!svg.includes("null"));
 });
