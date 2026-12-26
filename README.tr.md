@@ -49,7 +49,7 @@ Spotlight kartında takipçi yerine şu bilgiler bulunur:
 - **Açılan PR:** kullanıcının başka açık repolar dahil tüm zamanlarda açtığı herkese açık PR'lar.
 - **PR birleşme oranı:** birleşmiş açık PR sayısının tüm açık PR'lara oranı; PR yoksa oran uydurulmaz.
 
-Dairesel gösterge güncel seriyi, bu dönemdeki en uzun seriyle karşılaştırır. A+/A gibi kapalı bir notlandırma veya resmi GitHub beceri puanı kullanılmaz. Özel repo düğümleri açık commit hesabından çıkarılır. Katkı takvimi anonim istekle okunur; profil sahibinin herkese açtığı özel katkı sayıları içerebilir, özel repo ayrıntılarına erişilmez. Takvim eksik veya erişilemezse katkı serisi kullanılamaz olarak kalır. Yedi günlük sorgu pencerelerinden biri 100 repo sınırını aşarsa veya veri eksikse açık commit sayıları kullanılamaz olarak kalır; eksik toplam tam sonuç gibi gösterilmez.
+Dairesel gösterge güncel seriyi, bu dönemdeki en uzun seriyle karşılaştırır. A+/A gibi kapalı bir notlandırma veya resmi GitHub beceri puanı kullanılmaz. Özel repo düğümleri açık commit hesabından çıkarılır. Katkı takvimi anonim istekle okunur; profil sahibinin herkese açtığı özel katkı sayıları içerebilir, özel repo ayrıntılarına erişilmez. Takvim eksik veya erişilemezse katkı serisi kullanılamaz olarak kalır. Yedi günlük sorgu pencerelerinden biri GitHub'ın 100 repo sınırını aşarsa gün gün yeniden sorgulanır. Tek bir gün bu sınırı aşarsa GitHub'ın o güne ait toplamı kullanılır; bu yalnızca özel katkıları okuyamayan zamanlanmış Actions taramasında yapılır. Veri yine de eksikse açık commit sayıları kullanılamaz olarak kalır; eksik toplam tam sonuç gibi gösterilmez.
 
 Aktivite verisi yoksa gerçek yıldız/repo/fork/dil sayıları kullanılır. Repo ve dil filtreleri hesap genelindeki PR/commit aktivitesini daraltmaz. Kart altındaki teknik ibareler kaldırıldı; kaynak tarihi, kapsam ve hesap yöntemi stüdyodaki ayrıntılarda, JSON'da, SVG erişilebilirlik açıklamasında ve bu rehberde bulunur.
 
@@ -85,9 +85,9 @@ Sayım, bayt toplamı veya gösterilen yüzde uyuşmazsa kontrol başarısız ol
 
 ```html
 <div align="center">
-  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=stats&amp;v=spacing-2&amp;theme=midnight&amp;locale=tr" alt="GitHub istatistikleri" />
+  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=stats&amp;v=spacing-3&amp;theme=midnight&amp;locale=tr" alt="GitHub istatistikleri" />
   &emsp;&emsp;
-  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=languages&amp;v=spacing-2&amp;theme=midnight&amp;locale=tr&amp;coverage=legacy100&amp;percentage=shown&amp;langs_count=4" alt="Kod boyutuna göre diller — Readme Stats uyumu" />
+  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=languages&amp;v=spacing-3&amp;theme=midnight&amp;locale=tr&amp;coverage=legacy100&amp;percentage=shown&amp;langs_count=4" alt="Kod boyutuna göre diller — Readme Stats uyumu" />
 </div>
 ```
 

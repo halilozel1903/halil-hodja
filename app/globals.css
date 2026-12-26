@@ -1859,3 +1859,17 @@ footer > a:last-child {
 .cards-pair .stat-card:nth-child(2) {
   max-width: 500px;
 }
+/* Keep the hero label and tags clear of the card's own numbers. */
+.hero-art {
+  height: auto;
+  padding: 58px 0 52px;
+}
+.art-label {
+  top: 0;
+}
+.tag-one {
+  top: 22px;
+}
+.tag-two {
+  bottom: 8px;
+}

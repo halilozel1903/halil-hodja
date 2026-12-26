@@ -14,7 +14,6 @@ import {
   LoaderCircle,
   SlidersHorizontal,
   Sparkles,
-  Star,
   X,
   CircleHelp,
   Link2,
@@ -26,6 +25,12 @@ import { renderCard, themes, cardDimensions, CARD_REVISION } from "@/lib/hodja/c
 type Locale = "en" | "tr";
 type Theme = keyof typeof themes;
 type Profile = Parameters<typeof renderCard>[0];
+// API messages are English; the Turkish studio explains the same statuses.
+const turkishErrors: Record<number, string> = {
+  400: "Geçerli bir GitHub kullanıcı adı gir (1–39 harf, rakam veya tek tire).",
+  404: "GitHub kullanıcısı bulunamadı. Kullanıcı adını kontrol edip tekrar dene.",
+  429: "GitHub istek sınırına ulaşıldı. Lütfen bir süre sonra tekrar dene.",
+};
 const source = "https://github.com/halilozel1903/halil-hodja";
 const words = {
   en: {
@@ -204,7 +209,9 @@ export default function Home() {
   const [format, setFormat] = useState("markdown");
   const [profile, setProfile] = useState<Profile | null>(null);
   const [busy, setBusy] = useState(true);
-  const [error, setError] = useState("");
+  const [error, setError] = useState<{ status: number; message: string } | null>(
+    null,
+  );
   const [toast, setToast] = useState("");
   const [copied, setCopied] = useState(false);
   const [origin, setOrigin] = useState(
@@ -237,22 +244,26 @@ export default function Home() {
         exclude,
       });
     setBusy(true);
-    setError("");
+    setError(null);
     try {
       const result = await fetch(`/api/profile?${p}`, {
         signal: abort.signal,
         cache: "no-store",
       });
       const data = (await result.json()) as Profile & { error?: string };
-      if (!result.ok)
-        throw new Error(data.error || "Could not load GitHub data.");
-      setProfile(data);
-    } catch (err) {
+      if (abort.signal.aborted) return;
+      if (result.ok) setProfile(data);
+      else {
+        setProfile(null);
+        setError({
+          status: result.status,
+          message: data.error || "Could not load GitHub data.",
+        });
+      }
+    } catch {
       if (!abort.signal.aborted) {
         setProfile(null);
-        setError(
-          err instanceof Error ? err.message : "Could not load GitHub data.",
-        );
+        setError({ status: 0, message: "Could not load GitHub data." });
       }
     } finally {
       if (!abort.signal.aborted) setBusy(false);
@@ -262,6 +273,8 @@ export default function Home() {
     const p = new URLSearchParams(window.location.search);
     const u = p.get("username") || "halilozel1903";
     const m = p.get("metric") === "repos" ? "repos" : "bytes";
+    // The shared link is only readable in the browser, after hydration.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setUsername(u);
     setStyle(p.get("style") === "classic" ? "classic" : "spotlight");
     setChart(p.get("chart") === "bar" ? "bar" : "donut");
@@ -296,6 +309,8 @@ export default function Home() {
       controller.current?.abort();
       if (toastTimer.current) clearTimeout(toastTimer.current);
     };
+    // Runs once: later scans are started by the form.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   useEffect(() => {
     document.documentElement.lang = locale;
@@ -778,7 +793,12 @@ export default function Home() {
                       ? "Veriler yüklenemedi"
                       : "Couldn’t load this profile"}
                   </h3>
-                  <p>{error}</p>
+                  <p>
+                    {locale === "tr"
+                      ? turkishErrors[error.status] ||
+                        "GitHub verileri şu an alınamadı. Lütfen biraz sonra tekrar dene."
+                      : error.message}
+                  </p>
                   <button onClick={() => void generate()}>
                     {t.retry}
                     <ArrowRight size={14} />

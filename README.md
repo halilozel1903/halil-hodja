@@ -45,9 +45,9 @@ Use the [studio](https://halil-hodja.halilozel1903.chatgpt.site) or paste:
 
 ```html
 <div align="center">
-  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=stats&amp;v=spacing-2&amp;theme=midnight" alt="GitHub statistics" />
+  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=stats&amp;v=spacing-3&amp;theme=midnight" alt="GitHub statistics" />
   &emsp;&emsp;
-  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=languages&amp;v=spacing-2&amp;theme=midnight&amp;coverage=legacy100&amp;percentage=shown&amp;langs_count=4" alt="Top languages by code bytes — Readme Stats compatibility" />
+  <img height="280" src="https://halil-hodja.halilozel1903.chatgpt.site/api/card?username=halilozel1903&amp;type=languages&amp;v=spacing-3&amp;theme=midnight&amp;coverage=legacy100&amp;percentage=shown&amp;langs_count=4" alt="Top languages by code bytes — Readme Stats compatibility" />
 </div>
 ```
 
@@ -65,7 +65,7 @@ Spotlight cards prioritize work over audience size:
 
 PR counts are all-time; commit and contribution-streak metrics use a 365-date window. The ring compares the current contribution streak with the best contribution streak in that window. There is no opaque A+/A grade or official GitHub ranking claim.
 
-Private repository nodes are filtered out before counting public commits. The contribution calendar is fetched anonymously and may include publicly disclosed private counts; no private repository details are accessed. If the calendar is incomplete or unavailable, contribution streaks stay unavailable. Commit data is collected in non-overlapping seven-day windows; if a window exceeds GitHub's 100-repository cap or pagination is incomplete, public commit metrics are unavailable rather than fabricated. Unknown values never become successful zeros. When activity data is unavailable, cards use actual repository/star/fork/language counts. Followers remain in the backward-compatible JSON profile but are not displayed on the cards.
+Private repository nodes are filtered out before counting public commits. The contribution calendar is fetched anonymously and may include publicly disclosed private counts; no private repository details are accessed. If the calendar is incomplete or unavailable, contribution streaks stay unavailable. Commit data is collected in non-overlapping seven-day windows. A window with more than 100 repositories, GitHub's cap, is collected again day by day. A single day above the cap uses GitHub's own day total, only in the scheduled Actions scan, whose token cannot read private contributions. If data is still incomplete, public commit metrics are unavailable rather than fabricated. Unknown values never become successful zeros. When activity data is unavailable, cards use actual repository/star/fork/language counts. Followers remain in the backward-compatible JSON profile but are not displayed on the cards.
 
 Repository/star/fork totals still reflect included public owned repositories. `coverage` affects languages; it does not filter account-wide PR or commit activity. The source time is preserved. Visual scope footnotes were removed from the exported cards; detailed coverage, denominators, dates and definitions remain in SVG accessibility descriptions, studio details, JSON and this guide.
 
